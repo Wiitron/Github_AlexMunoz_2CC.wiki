@@ -1,4 +1,0 @@
-Flame Of Revenge, Indice
-
-
-
