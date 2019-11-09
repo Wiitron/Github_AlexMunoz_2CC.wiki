@@ -9,6 +9,8 @@ Superar a los demás es la única forma de conseguir que conozcan tu nombre. Per
 
 [Resumen general de la historia](http://www.limni.net)
 
+![Brotherhood](https://i.pinimg.com/originals/32/70/5b/32705b3a4fe24356a4f491c89afe7b7c.png)
+
 
 
 
